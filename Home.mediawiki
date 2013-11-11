@@ -11,7 +11,7 @@
 ** Weekly meetings, e-mail and through this site.
 
 * How are you going to record/preserve those communications?
-** Through a wiki page MeetingNotes.
+** Through a wiki page [[Meeting Notes]].
 
 * How are you going to work? always as a group / sub-groups / team programming / independently except for scheduled meetings
 ** Independently except for scheduled meetings.
@@ -20,13 +20,13 @@
 ** Using Subversion with this site as a host.
 
 * How will you document the tasks that you have developed from the user stores?
-** Through a wiki page TaskList
+** Through a wiki page [[Task List]]
 
 * Where will the current scrum list (those tasks selected to be completed during this scrum) be located?
-** Through a wiki page TaskList
+** Through a wiki page [[Task List]]
 
 * How will you document changes to the task and the current scrum list during a scrum?
-** Through a wiki page TaskList
+** Through a wiki page [[Task List]]
 
 * How are you going to write the SWR and DD during the semester? likely Word or Google Doc - I need the current version at each technical review with the ability to view changes since the previous version
 ** Design Document
@@ -37,7 +37,7 @@
 ** Users Manual, and any other documentation required from the client
 
 * What is your task list for Scrum #1?
-** See wiki page TaskList
+** See wiki page [[Task List]]
 
 = Scrum Technical Review =
 * Provide the status for each scheduled task in your scrum sprint list. finished / not finished (what is left to do) / no longer needed, how close was your time estimate?
