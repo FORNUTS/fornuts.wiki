@@ -1,25 +1,25 @@
 = Tasks =
-* ~~Fix bugs in translated FORTRAN code.~~
-** ~~Flag parser sanity checks.~~
-** ~~Bug fixes in the simulations.~~
-* ~~Investigate cross platform GUI frameworks.~~
+* <strike>Fix bugs in translated FORTRAN code.</strike>
+** <strike>Flag parser sanity checks.</strike>
+** <strike>Bug fixes in the simulations.</strike>
+* <strike>Investigate cross platform GUI frameworks.</strike>
 ** We have chosen Qt framework.
-* ~~Test translated code against other known good simulations.~~
+* <strike>Test translated code against other known good simulations.</strike>
 * Makefile for Linux build.
-* ~~Refactor out common code between GUI and cmdline.~~
-* ~~Finalize file input.~~
-* ~~Create GUI mock ups for client.~~
+* <strike>Refactor out common code between GUI and cmdline.</strike>
+* <strike>Finalize file input.</strike>
+* <strike>Create GUI mock ups for client.</strike>
 * Display output for each simulation year in a UI.
 
 == Karl's Tasks ==
-* ~~Test code against other known good simulations.~~
-* ~~Work on the Design Document~~
+* <strike>Test code against other known good simulations.</strike>
+* <strike>Work on the Design Document</strike>
 * makefile for linux build
-* ~~refactor common code out~~
+* <strike>refactor common code out</strike>
 
 ==Syler's Task ==
-* ~~Figure out how to get variables from the Qt xml file to the correct location.~~
+* <strike>Figure out how to get variables from the Qt xml file to the correct location.</strike>
 
 == Matt's Task ==
-* ~~Upload GUI mock up to repository.~~
-* ~~Figure out how to "run" the simulation.~~
+* <strike>Upload GUI mock up to repository.</strike>
+* <strike>Figure out how to "run" the simulation.</strike>
