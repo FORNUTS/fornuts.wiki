@@ -1,31 +1,31 @@
 = List =
 
-* ~~Dynamic tab generation on simulations~~
-* ~~Graph generation~~
+* <strike>Dynamic tab generation on simulations</strike>
+* <strike>Graph generation</strike>
 * makefile for Linux
-* ~~Uniform look and feel across platforms~~
-* ~~Handle different resolutions gracefully~~
+* <strike>Uniform look and feel across platforms</strike>
+* <strike>Handle different resolutions gracefully</strike>
 * Documentation
-* ~~Clean core code~~
+* <strike>Clean core code</strike>
 * Packages for distribution
-* ~~csv file generation~~
-* ~~File I/O in GUI~~
+* <strike>csv file generation</strike>
+* <strike>File I/O in GUI</strike>
 
 = Split =
 
 == Syler ==
-* ~~File I/O in GUI~~
-* ~~Example ini files~~
-* ~~More GUI stuff~~
-* ~~Testing inputs~~
-* ~~GUI experimentation~~
+* <strike>File I/O in GUI</strike>
+* <strike>Example ini files</strike>
+* <strike>More GUI stuff</strike>
+* <strike>Testing inputs</strike>
+* <strike>GUI experimentation</strike>
 
 == Matt ==
-* ~~Graph generation~~
+* <strike>Graph generation</strike>
 * Documentation
 * Mac package
 
 == Karl ==
-* ~~Clean core code~~
+* <strike>Clean core code</strike>
 * linux makefile
-* ~~Dynamic tab generation~~
+* <strike>Dynamic tab generation</strike>
