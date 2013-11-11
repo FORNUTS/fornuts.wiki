@@ -1,0 +1,11 @@
+= Task List for Scrum #1 (02/05/13) =
+== Karl ==
+* Create C/C++ flag parser and start writing documentation
+
+== Syler ==
+* Create C/C++ file and stdio
+
+== Matt ==
+* Covert FORTRAN mathematical expressions to C/C++
+
+[TaskList Master Task List]
