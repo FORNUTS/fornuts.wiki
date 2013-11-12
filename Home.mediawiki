@@ -91,7 +91,8 @@
 * Do a live demo of your project.
 
 = Software Requirements Document (SWR) =
-
+[http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download  Download]
 = Design Document (DD) =
-
-= Software Process Documents =
+[http://sourceforge.net/projects/fornuts/files/Documentation/Design%20Document.pdf/download Download]
+= Users Manual =
+[http://sourceforge.net/projects/fornuts/files/Documentation/Users%20Manual.pdf/download Download]
