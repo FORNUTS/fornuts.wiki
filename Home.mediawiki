@@ -29,9 +29,9 @@
 ** Through a wiki page [[Task List]]
 
 * How are you going to write the SWR and DD during the semester? likely Word or Google Doc - I need the current version at each technical review with the ability to view changes since the previous version
-** Design Document
-** Software Requirements Document
-** User Manual
+** [http://sourceforge.net/projects/fornuts/files/Documentation/Design%20Document.pdf/download Design Document]
+** [http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download Software Requirements Document]
+** [http://sourceforge.net/projects/fornuts/files/Documentation/Users%20Manual.pdf/download User Manual]
 
 * What documentation for the client will be required? How are you going to create that? user's manual / in app help / FAQs / administrator's manual / developer's manual (how to add functionality) / etc which will differ based on each project
 ** Users Manual, and any other documentation required from the client
@@ -91,7 +91,7 @@
 * Do a live demo of your project.
 
 = Software Requirements Document (SWR) =
-[http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download  Download]
+[http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download Download]
 = Design Document (DD) =
 [http://sourceforge.net/projects/fornuts/files/Documentation/Design%20Document.pdf/download Download]
 = Users Manual =
