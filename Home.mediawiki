@@ -93,9 +93,5 @@ To download click [https://github.com/FORNUTS/fornuts/releases/tag/v1.0 here]. T
 
 * Do a live demo of your project.
 
-= Software Requirements Document (SWR) =
-[http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download Download]
-= Design Document (DD) =
-[http://sourceforge.net/projects/fornuts/files/Documentation/Design%20Document.pdf/download Download]
-= Users Manual =
-[http://sourceforge.net/projects/fornuts/files/Documentation/Users%20Manual.pdf/download Download]
+= Documentation =
+To view the documentation associated with this project, including the Users Manual, Design Documentation, and the Software Requirements Document click [https://github.com/FORNUTS/fornuts/releases/tag/Documents here]
