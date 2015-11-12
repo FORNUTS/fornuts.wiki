@@ -1,18 +1,5 @@
 = Downloading = 
-== Mac OS X ==
-Simply download the dmg [http://sourceforge.net/projects/fornuts/files/fornuts.dmg/download here]. Contains both the GUI and command line versions of the software. Drag and drop the program into your Applications folder and you are good to go.
-
-== Windows ==
-Simply download the msi installer [http://sourceforge.net/projects/fornuts/files/FORNUTS.msi/download here] run the installer and thats it. This will provide you with both the GUI and command line version. 
-
-Note, you must have DirectX 10 installed in order for the GUI to work on Windows, you can download it [http://www.microsoft.com/en-us/download/details.aspx?id=35 here]. 
-
-== Linux ==
-Download from [http://sourceforge.net/projects/fornuts/files/fornuts.tar.gz/download here] untar the package. 
-
-To compile the commandline version simply go in the cmd/ folder and run 'make', fornuts_cmd will be generated.  
-
-To compile the gui version QT is required to be installed.  After which go into the gui/fornuts folder and run a 'qmake fornuts.pro'.  This will generate a makefile which can be used by running 'make'.  The gui binary will be generated as fornuts.
+To download click [https://github.com/FORNUTS/fornuts/releases/tag/v1.0 here]. This will bring you to the page where you can find the download/install instructions and the application for either Mac OS X, Windows, or Linux.
 
 = Assignment Requirements =
 * Assignment Requirements as shown at http://www.cs.uaf.edu/2013/spring/cs472/assignments.html
