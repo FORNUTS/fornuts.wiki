@@ -32,9 +32,7 @@ To download click [https://github.com/FORNUTS/fornuts/releases/tag/v1.0 here]. T
 ** Through a wiki page [[Task List]]
 
 * How are you going to write the SWR and DD during the semester? likely Word or Google Doc - I need the current version at each technical review with the ability to view changes since the previous version
-** [http://sourceforge.net/projects/fornuts/files/Documentation/Design%20Document.pdf/download Design Document]
-** [http://sourceforge.net/projects/fornuts/files/Documentation/Software%20Requirements%20Document.pdf/download Software Requirements Document]
-** [http://sourceforge.net/projects/fornuts/files/Documentation/Users%20Manual.pdf/download User Manual]
+** For all of the documents (SWR, DD, and Users Manual) look [https://github.com/FORNUTS/fornuts/releases/tag/Documents here].
 
 * What documentation for the client will be required? How are you going to create that? user's manual / in app help / FAQs / administrator's manual / developer's manual (how to add functionality) / etc which will differ based on each project
 ** Users Manual, and any other documentation required from the client
