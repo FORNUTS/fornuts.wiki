@@ -20,7 +20,7 @@ To download click [https://github.com/FORNUTS/fornuts/releases/tag/v1.0 here]. T
 ** Independently except for scheduled meetings.
 
 * What Version Control System are you going to use for the code? likely Git or Subversion
-** Using Subversion with this site as a host.
+** Using Git with this site as a host.
 
 * How will you document the tasks that you have developed from the user stores?
 ** Through a wiki page [[Task List]]
